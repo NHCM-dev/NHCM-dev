@@ -16,8 +16,9 @@ I primarily work with C/C++ and Java. Focusing on low-level software, developer 
 
 ## Technical Skills
 The programming language I can use: C, C++, Java  
-The tools I can use: Git, CMake, Gradle, IntellIj IDEA, CLion, Shell, Codex
-Projects I've built: 
+The tools I can use: Git, CMake, Gradle, IntellIj IDEA, CLion, Shell, Codex  
+
+## Projects I've built: 
 - cppjavac:  A Java compiler implemented from scratch in C++
 - JVMRTDP: A runtime JVM analyzing utiltiy program encapsulated with LLMs and JavaAPI support
 - BytecodeVM: A Java bytecode protection solution using Virtual machine as strategy
